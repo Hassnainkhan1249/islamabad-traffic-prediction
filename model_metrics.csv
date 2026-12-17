@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1-Score
+KNN,85.03,85.14,85.03,85.06
+Decision Tree,86.77,87.03,86.77,86.82
+Random Forest,86.77,87.03,86.77,86.82
